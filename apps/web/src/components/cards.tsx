@@ -37,11 +37,7 @@ export function MediaCard({
   thumb: string; title: string; meta?: string; duration?: string; premium?: boolean; onClick?: () => void; basis?: string; fixed?: boolean;
 }) {
   return (
-<<<<<<< HEAD
     <div className="h-op" onClick={onClick} style={{ flex: fixed ? `0 0 ${basis}` : undefined, cursor: 'pointer', minWidth: 0 }}>
-=======
-    <div className="h-op" onClick={onClick} style={{ flex: fixed ? `0 0 ${basis}` : undefined, cursor: 'pointer' }}>
->>>>>>> d60a72a979a6c5da0874e8b144479f4238e92233
       <div style={{ position: 'relative', borderRadius: 12, overflow: 'hidden', aspectRatio: '16/9', background: '#0A0A0F' }}>
         <div style={{ position: 'absolute', inset: 0, opacity: 0.85, backgroundImage: bgOf(thumb), backgroundSize: 'cover', backgroundPosition: 'center' }} />
         <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(180deg,rgba(10,10,15,0) 45%,rgba(10,10,15,0.7))' }} />
@@ -64,11 +60,7 @@ export function MediaCard({
 /** 9:16 reel poster card (trending reels rail). */
 export function ReelPoster({ thumb, title, views, onClick }: { thumb: string; title: string; views: string; onClick?: () => void }) {
   return (
-<<<<<<< HEAD
     <div className="h-op" onClick={onClick} style={{ flex: '0 0 clamp(130px,34vw,150px)', cursor: 'pointer', minWidth: 0 }}>
-=======
-    <div className="h-op" onClick={onClick} style={{ flex: '0 0 clamp(130px,34vw,150px)', cursor: 'pointer' }}>
->>>>>>> d60a72a979a6c5da0874e8b144479f4238e92233
       <div style={{ position: 'relative', borderRadius: 12, overflow: 'hidden', aspectRatio: '9/16', background: '#0A0A0F' }}>
         <div style={{ position: 'absolute', inset: 0, opacity: 0.85, backgroundImage: bgOf(thumb), backgroundSize: 'cover', backgroundPosition: 'center' }} />
         <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(180deg,rgba(10,10,15,0) 40%,rgba(10,10,15,0.82) 100%)' }} />
@@ -87,11 +79,7 @@ export function ReelPoster({ thumb, title, views, onClick }: { thumb: string; ti
 /** Top-10 poster with big outlined rank numeral (2:3). */
 export function Top10Card({ rank, thumb, onClick }: { rank: number; thumb: string; onClick?: () => void }) {
   return (
-<<<<<<< HEAD
     <div className="h-op" onClick={onClick} style={{ flex: 'none', display: 'flex', alignItems: 'flex-end', cursor: 'pointer', paddingLeft: 'clamp(26px,3vw,40px)', minWidth: 0 }}>
-=======
-    <div className="h-op" onClick={onClick} style={{ flex: 'none', display: 'flex', alignItems: 'flex-end', cursor: 'pointer', paddingLeft: 'clamp(26px,3vw,40px)' }}>
->>>>>>> d60a72a979a6c5da0874e8b144479f4238e92233
       <span style={{ font: `800 clamp(90px,10vw,140px)/0.72 var(--font-display)`, color: 'var(--sunken)', WebkitTextStroke: '2px var(--border-strong)', marginRight: -18, position: 'relative', zIndex: 0, pointerEvents: 'none', userSelect: 'none' } as React.CSSProperties}>{rank}</span>
       <div style={{ position: 'relative', zIndex: 1, width: 'clamp(120px,26vw,150px)', aspectRatio: '2/3', borderRadius: 12, overflow: 'hidden', background: '#0A0A0F', boxShadow: '0 8px 20px rgba(0,0,0,.14)' }}>
         <div style={{ position: 'absolute', inset: 0, backgroundImage: bgOf(thumb), backgroundSize: 'cover', backgroundPosition: 'center' }} />
@@ -103,11 +91,7 @@ export function Top10Card({ rank, thumb, onClick }: { rank: number; thumb: strin
 /** Live match card (home "Live now" rail) — pulsing LIVE badge + score line. */
 export function LiveCard({ m, onClick }: { m: { bg?: string; thumb: string; sport: string; league: string; as: string; bs: string; an: string; bn: string; meta: string }; onClick?: () => void }) {
   return (
-<<<<<<< HEAD
     <div className="h-op" onClick={onClick} style={{ flex: '0 0 clamp(240px,64vw,290px)', cursor: 'pointer', minWidth: 0 }}>
-=======
-    <div className="h-op" onClick={onClick} style={{ flex: '0 0 clamp(240px,64vw,290px)', cursor: 'pointer' }}>
->>>>>>> d60a72a979a6c5da0874e8b144479f4238e92233
       <div style={{ position: 'relative', borderRadius: 12, overflow: 'hidden', aspectRatio: '16/9', background: '#0A0A0F' }}>
         <div style={{ position: 'absolute', inset: 0, opacity: 0.9, backgroundImage: bgOf(m.thumb), backgroundSize: 'cover', backgroundPosition: 'center' }} />
         <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(180deg,rgba(10,10,15,0) 42%,rgba(10,10,15,0.78))' }} />

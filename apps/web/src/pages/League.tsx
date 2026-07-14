@@ -64,15 +64,9 @@ export function League() {
           <>
             {sectionH('Standings')}
             <div style={{ background: 'var(--card)', border: '1px solid var(--border)', borderRadius: 16, overflow: 'hidden', maxWidth: 760 }}>
-<<<<<<< HEAD
               <div style={{ display: 'grid', gridTemplateColumns: '34px minmax(0,1fr) 44px 44px 56px', gap: 10, padding: '14px 18px', background: 'var(--sunken)', font: `700 10px/1 ${F}`, letterSpacing: '.06em', textTransform: 'uppercase', color: 'var(--text-tertiary)' }}><span>#</span><span>Team</span><span style={{ textAlign: 'center' }}>P</span><span style={{ textAlign: 'center' }}>W</span><span style={{ textAlign: 'right' }}>Pts</span></div>
               {standings.map((t) => (
                 <div key={t.code} style={{ display: 'grid', gridTemplateColumns: '34px minmax(0,1fr) 44px 44px 56px', gap: 10, padding: '15px 18px', borderBottom: '1px solid var(--border-subtle)', alignItems: 'center' }}>
-=======
-              <div style={{ display: 'grid', gridTemplateColumns: '34px 1fr 44px 44px 56px', gap: 10, padding: '14px 18px', background: 'var(--sunken)', font: `700 10px/1 ${F}`, letterSpacing: '.06em', textTransform: 'uppercase', color: 'var(--text-tertiary)' }}><span>#</span><span>Team</span><span style={{ textAlign: 'center' }}>P</span><span style={{ textAlign: 'center' }}>W</span><span style={{ textAlign: 'right' }}>Pts</span></div>
-              {standings.map((t) => (
-                <div key={t.code} style={{ display: 'grid', gridTemplateColumns: '34px 1fr 44px 44px 56px', gap: 10, padding: '15px 18px', borderBottom: '1px solid var(--border-subtle)', alignItems: 'center' }}>
->>>>>>> d60a72a979a6c5da0874e8b144479f4238e92233
                   <span className="ae-tnum" style={{ font: `800 15px/1 var(--font-display)`, color: t.rankColor }}>{t.p}</span>
                   <div style={{ display: 'flex', alignItems: 'center', gap: 10, minWidth: 0 }}><span style={{ width: 30, height: 30, borderRadius: 8, background: 'var(--sunken)', border: '1px solid var(--border)', display: 'flex', alignItems: 'center', justifyContent: 'center', font: `700 11px/1 var(--font-display)`, color: 'var(--text-primary)', flex: 'none' }}>{t.code}</span><div style={{ minWidth: 0 }}><div style={{ font: `700 13px/1.1 ${F}`, color: 'var(--text-primary)', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{t.name}</div><div className="ae-tnum" style={{ font: `500 10px/1 ${F}`, color: 'var(--text-tertiary)', marginTop: 3 }}>NRR {t.nrr}</div></div></div>
                   <span className="ae-tnum" style={{ font: `500 13px/1 ${F}`, color: 'var(--text-secondary)', textAlign: 'center' }}>{t.played}</span>

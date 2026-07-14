@@ -62,15 +62,9 @@ export function Match() {
               </div>
             ) : (
               <div style={{ background: 'var(--card)', border: '1px solid var(--border)', borderRadius: 14, overflow: 'hidden' }}>
-<<<<<<< HEAD
                 <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0,1fr) 46px 46px 60px', gap: 8, padding: '12px 16px', background: 'var(--sunken)', font: `700 10px/1 ${F}`, letterSpacing: '.06em', textTransform: 'uppercase', color: 'var(--text-tertiary)' }}><span>Batter</span><span style={{ textAlign: 'right' }}>R</span><span style={{ textAlign: 'right' }}>B</span><span style={{ textAlign: 'right' }}>SR</span></div>
                 {scorecard.map((p, i) => (
                   <div key={i} style={{ display: 'grid', gridTemplateColumns: 'minmax(0,1fr) 46px 46px 60px', gap: 8, padding: '14px 16px', borderBottom: '1px solid var(--border-subtle)', alignItems: 'center' }}><div style={{ minWidth: 0 }}><div style={{ font: `700 14px/1.1 ${F}`, color: 'var(--text-primary)', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{p.name}</div><div style={{ font: `500 11px/1 ${F}`, color: 'var(--text-tertiary)', marginTop: 4, whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{p.how}</div></div><span className="ae-tnum" style={{ font: `800 15px/1 var(--font-display)`, color: 'var(--text-primary)', textAlign: 'right' }}>{p.r}</span><span className="ae-tnum" style={{ font: `500 13px/1 ${F}`, color: 'var(--text-secondary)', textAlign: 'right' }}>{p.b}</span><span className="ae-tnum" style={{ font: `500 13px/1 ${F}`, color: 'var(--text-secondary)', textAlign: 'right' }}>{p.sr}</span></div>
-=======
-                <div style={{ display: 'grid', gridTemplateColumns: '1fr 46px 46px 60px', gap: 8, padding: '12px 16px', background: 'var(--sunken)', font: `700 10px/1 ${F}`, letterSpacing: '.06em', textTransform: 'uppercase', color: 'var(--text-tertiary)' }}><span>Batter</span><span style={{ textAlign: 'right' }}>R</span><span style={{ textAlign: 'right' }}>B</span><span style={{ textAlign: 'right' }}>SR</span></div>
-                {scorecard.map((p, i) => (
-                  <div key={i} style={{ display: 'grid', gridTemplateColumns: '1fr 46px 46px 60px', gap: 8, padding: '14px 16px', borderBottom: '1px solid var(--border-subtle)', alignItems: 'center' }}><div><div style={{ font: `700 14px/1.1 ${F}`, color: 'var(--text-primary)' }}>{p.name}</div><div style={{ font: `500 11px/1 ${F}`, color: 'var(--text-tertiary)', marginTop: 4 }}>{p.how}</div></div><span className="ae-tnum" style={{ font: `800 15px/1 var(--font-display)`, color: 'var(--text-primary)', textAlign: 'right' }}>{p.r}</span><span className="ae-tnum" style={{ font: `500 13px/1 ${F}`, color: 'var(--text-secondary)', textAlign: 'right' }}>{p.b}</span><span className="ae-tnum" style={{ font: `500 13px/1 ${F}`, color: 'var(--text-secondary)', textAlign: 'right' }}>{p.sr}</span></div>
->>>>>>> d60a72a979a6c5da0874e8b144479f4238e92233
                 ))}
               </div>
             )}
