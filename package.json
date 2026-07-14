@@ -1,0 +1,19 @@
+{
+  "name": "adiyogi-emperia",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Adiyogi Emperia — India-first live-sports streaming web app (frontend milestone).",
+  "workspaces": [
+    "apps/web",
+    "apps/web-server",
+    "apps/api"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace apps/web",
+    "build:web": "npm run build --workspace apps/web",
+    "build:server": "npm run build --workspace apps/web-server",
+    "build": "npm run build:web && npm run build:server",
+    "start": "npm run build && npm run start:prod --workspace apps/web-server",
+    "start:prod": "npm run start:prod --workspace apps/web-server"
+  }
+}

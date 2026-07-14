@@ -1,0 +1,4 @@
+/* Theme entry — order matters: tokens first, then animations, then base. */
+@import './theme/tokens.css';
+@import './theme/animations.css';
+@import './theme/base.css';

@@ -1,0 +1,66 @@
+/* Base reset + globals — ported from the prototype's inline base styles (§7). */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: var(--font-system);
+  background: var(--bg-app);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+::selection { background: rgba(255, 107, 26, 0.22); }
+a { color: inherit; text-decoration: none; }
+button { font-family: inherit; }
+input, textarea { font-family: inherit; }
+
+/* Tabular numerals — use on scores, prices, dates, counters (§7). */
+.ae-tnum { font-variant-numeric: tabular-nums lining-nums; }
+
+/* Horizontal rails — hidden scrollbars. */
+.ae-hscroll { scrollbar-width: none; -ms-overflow-style: none; }
+.ae-hscroll::-webkit-scrollbar { display: none; height: 0; }
+
+/* Reels vertical snap feed — hidden scrollbar. */
+.ae-reelscroll { scrollbar-width: none; -ms-overflow-style: none; }
+.ae-reelscroll::-webkit-scrollbar { display: none; width: 0; }
+
+/* ---- Reusable hover helpers (mirror the prototype's style-hover) ---- */
+.h-op:hover { opacity: .94; }
+.h-op9:hover { opacity: .9; }
+.h-bright:hover { filter: brightness(1.06); }
+.h-bright7:hover { filter: brightness(1.07); }
+.h-bright-dark:hover { filter: brightness(0.96); }
+.h-bg:hover { background: var(--hover); }
+.h-card:hover { border-color: var(--border-strong); box-shadow: 0 12px 30px rgba(0, 0, 0, .09); }
+.h-card-soft:hover { border-color: var(--border-strong); box-shadow: 0 10px 24px rgba(0, 0, 0, .06); }
+.h-accent:hover { border-color: var(--accent); color: var(--accent); }
+.h-accent-border:hover { border-color: var(--accent); }
+.h-underline:hover { text-decoration: underline; }
+.h-lift:hover { transform: translateY(-2px); }
+.h-lift5:hover { transform: translateY(-5px); border-color: var(--accent); box-shadow: 0 16px 34px rgba(255, 107, 26, .12); }
+.h-strong:hover { border-color: var(--border-strong); }
+.h-navpill:hover { background: var(--hover); color: var(--text-primary); }
+.h-textprimary:hover { color: var(--text-primary); }
+
+/* Focus ring on text inputs used across forms. */
+.ae-input:focus { border-color: var(--accent); box-shadow: var(--focus-ring); outline: none; }
+
+.ae-field:focus-within { border-color: var(--accent); box-shadow: var(--focus-ring); }
+
+/* Plan cards lift on hover (Plans + subscription choose step). */
+.ae-plan-featured { transition: transform .3s ease, box-shadow .3s ease; }
+.ae-plan-featured:hover { transform: translateY(-6px); box-shadow: 0 32px 74px rgba(255, 107, 26, 0.28); }
+.ae-plan-plain { transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease; }
+.ae-plan-plain:hover { transform: translateY(-6px); border-color: var(--border-strong); box-shadow: 0 20px 44px rgba(16, 12, 26, 0.1); }
+
+/* Pass "Buy" button fills with the brand gradient on hover. */
+.ae-pass-btn:hover { background: var(--grad-brand); color: #fff !important; }
+
+/* Watchlist remove button turns red; device sign-out button. */
+.ae-remove:hover { background: rgba(230, 57, 70, 0.85); }
+.ae-signout:hover { background: rgba(230, 57, 70, .08); border-color: var(--live); }
+.ae-chip-x:hover { background: var(--accent); color: #fff; }
+
+/* Screen entrance animation utility. */
+.ae-screen { animation: ae-fade-up .3s ease; }
