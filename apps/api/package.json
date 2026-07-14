@@ -1,0 +1,24 @@
+{
+  "name": "@adiyogi/api",
+  "private": true,
+  "version": "0.1.0",
+  "description": "NEXT PHASE — Node.js + MongoDB REST API for Adiyogi Emperia. Scaffolded and intentionally empty for this frontend-only milestone.",
+  "scripts": {
+    "build": "nest build",
+    "start": "nest start",
+    "start:dev": "nest start --watch",
+    "start:prod": "node dist/main.js"
+  },
+  "dependencies": {
+    "@nestjs/common": "^10.4.4",
+    "@nestjs/core": "^10.4.4",
+    "@nestjs/platform-express": "^10.4.4",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.1"
+  },
+  "devDependencies": {
+    "@nestjs/cli": "^10.4.5",
+    "@types/node": "^22.7.4",
+    "typescript": "^5.6.2"
+  }
+}
