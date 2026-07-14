@@ -42,7 +42,11 @@ export function Reels() {
   }, []);
 
   return (
+<<<<<<< HEAD
     <div style={{ background: '#000', display: 'flex', flexDirection: 'column', overflow: 'hidden' }} className="ae-screen ae-vh-full">
+=======
+    <div style={{ height: '100vh', background: '#000', display: 'flex', flexDirection: 'column', overflow: 'hidden' }} className="ae-screen">
+>>>>>>> d60a72a979a6c5da0874e8b144479f4238e92233
       <header style={{ display: 'flex', alignItems: 'center', gap: 14, padding: '12px clamp(16px,4vw,40px)', position: 'relative', zIndex: 3, flex: 'none' }}>
         <button onClick={nav.back} style={{ display: 'inline-flex', alignItems: 'center', gap: 8, border: '1px solid rgba(255,255,255,0.2)', background: 'rgba(255,255,255,0.08)', cursor: 'pointer', font: `700 13px/1 ${F}`, color: '#fff', padding: '9px 14px', borderRadius: 10 }}><Icon name="arrow-left" size={16} />Back</button>
         <div style={{ font: `800 15px/1 ${F}`, color: '#fff' }}>Reels</div>

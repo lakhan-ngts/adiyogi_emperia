@@ -64,6 +64,7 @@ input, textarea { font-family: inherit; }
 
 /* Screen entrance animation utility. */
 .ae-screen { animation: ae-fade-up .3s ease; }
+<<<<<<< HEAD
 
 /* Full-bleed viewport height that accounts for mobile browser toolbars
    (Reels). Falls back to 100vh where dvh isn't supported. */
@@ -77,3 +78,5 @@ input, textarea { font-family: inherit; }
 @media (max-width: 820px) {
   .ae-hscroll { gap: 8px !important; }
 }
+=======
+>>>>>>> d60a72a979a6c5da0874e8b144479f4238e92233

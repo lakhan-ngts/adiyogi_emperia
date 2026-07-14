@@ -91,14 +91,22 @@ export function Home() {
 
         {/* HERO SLIDER */}
         <div style={{ marginBottom: 8 }}>
+<<<<<<< HEAD
           <div ref={heroRef} style={{ position: 'relative', width: '100%', borderRadius: 20, overflow: 'hidden', background: '#0A0A0F', aspectRatio: '21/9', minHeight: isMobile ? 'clamp(220px,32vw,320px)' : 'clamp(360px,52vw,440px)' }}>
             <div style={{ position: 'absolute', inset: 0, backgroundImage: bgOf(hero.thumb), backgroundSize: 'cover', backgroundPosition: 'center', transition: 'opacity .4s ease' }} />
             <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(100deg,rgba(10,10,15,0.9) 12%,rgba(10,10,15,0.55) 50%,rgba(10,10,15,0.2) 100%)' }} />
             <div style={{ position: 'absolute', inset: 0, padding: isMobile ? '14px' : 'clamp(20px,3vw,40px)', display: 'flex', flexDirection: 'column', justifyContent: 'flex-end', maxWidth: isMobile ? '100%' : 640 }}>
+=======
+          <div ref={heroRef} style={{ position: 'relative', borderRadius: 20, overflow: 'hidden', background: '#0A0A0F', aspectRatio: '21/9', minHeight: 'clamp(360px,52vw,440px)' }}>
+            <div style={{ position: 'absolute', inset: 0, backgroundImage: bgOf(hero.thumb), backgroundSize: 'cover', backgroundPosition: 'center', transition: 'opacity .4s ease' }} />
+            <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(100deg,rgba(10,10,15,0.9) 12%,rgba(10,10,15,0.55) 50%,rgba(10,10,15,0.2) 100%)' }} />
+            <div style={{ position: 'absolute', inset: 0, padding: 'clamp(20px,3vw,40px)', display: 'flex', flexDirection: 'column', justifyContent: 'flex-end', maxWidth: 640 }}>
+>>>>>>> d60a72a979a6c5da0874e8b144479f4238e92233
               <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 14 }}>
                 <span style={{ display: 'inline-flex', alignItems: 'center', gap: 5, height: 24, padding: '0 11px', borderRadius: 999, background: hero.badgeBg, color: '#fff', font: `800 10px/1 ${F}`, letterSpacing: '.14em' }}>{hero.badge}</span>
                 <span style={{ font: `700 11px/1 ${F}`, letterSpacing: '.12em', color: 'rgba(255,255,255,0.78)' }}>{hero.kicker}</span>
               </div>
+<<<<<<< HEAD
               <h1 style={{ font: isMobile ? '800 22px/1.02 var(--font-display)' : `800 clamp(1.7rem,3.6vw,3rem)/1.02 var(--font-display)`, color: '#fff', margin: 0, textTransform: 'uppercase', textWrap: 'pretty' } as React.CSSProperties}>{hero.title}</h1>
               <p style={{ font: isMobile ? `500 13px/1.4 ${F}` : `500 clamp(13px,1.4vw,15px)/1.5 ${F}`, color: 'rgba(255,255,255,0.82)', margin: '12px 0 0', maxWidth: isMobile ? '100%' : '48ch', textWrap: 'pretty' } as React.CSSProperties}>{hero.sub}</p>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10, marginTop: isMobile ? 14 : 22 }}>
@@ -107,6 +115,16 @@ export function Home() {
               </div>
             </div>
             <div style={{ position: 'absolute', right: isMobile ? 12 : 'clamp(16px,3vw,30px)', bottom: isMobile ? 12 : 'clamp(16px,3vw,30px)', display: 'flex', gap: 7 }}>
+=======
+              <h1 style={{ font: `800 clamp(1.7rem,3.6vw,3rem)/1.02 var(--font-display)`, color: '#fff', margin: 0, textTransform: 'uppercase', textWrap: 'pretty' } as React.CSSProperties}>{hero.title}</h1>
+              <p style={{ font: `500 clamp(13px,1.4vw,15px)/1.5 ${F}`, color: 'rgba(255,255,255,0.82)', margin: '12px 0 0', maxWidth: '48ch', textWrap: 'pretty' } as React.CSSProperties}>{hero.sub}</p>
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10, marginTop: 22 }}>
+                <button onClick={openHero} className="h-bright" style={{ display: 'inline-flex', alignItems: 'center', gap: 9, border: 'none', cursor: 'pointer', font: `700 15px/1 ${F}`, color: '#fff', background: 'var(--grad-brand)', padding: '15px 26px', borderRadius: 12, boxShadow: '0 8px 20px rgba(255,107,26,.36)' }}><Icon name="play" size={18} />{hero.cta}</button>
+                <button onClick={nav.plans} style={{ display: 'inline-flex', alignItems: 'center', gap: 9, cursor: 'pointer', font: `700 15px/1 ${F}`, color: '#fff', background: 'rgba(255,255,255,0.16)', border: '1px solid rgba(255,255,255,0.35)', padding: '15px 22px', borderRadius: 12 }}><Icon name="plus" size={17} />Watchlist</button>
+              </div>
+            </div>
+            <div style={{ position: 'absolute', right: 'clamp(16px,3vw,30px)', bottom: 'clamp(16px,3vw,30px)', display: 'flex', gap: 7 }}>
+>>>>>>> d60a72a979a6c5da0874e8b144479f4238e92233
               {heroDots.map((i) => (
                 <button key={i} onClick={() => setSlide(i)} style={{ cursor: 'pointer', border: 'none', width: i === slide % heroSlides.length ? 26 : 6, height: 6, borderRadius: 999, background: i === slide % heroSlides.length ? '#fff' : 'rgba(255,255,255,0.45)', padding: 0 }} />
               ))}
